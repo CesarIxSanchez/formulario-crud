@@ -1,0 +1,213 @@
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: #f8f9fa;
+    color: #212529;
+    margin: 0;
+    padding: 2rem;
+}
+
+h1 {
+    color: #343a40;
+    text-align: center;
+    font-size: 2.5rem;
+}
+
+p {
+    color: #343a40;
+    text-align: center;
+    font-size: 1.3rem;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 2rem 0;
+    background-color: #ffffff;
+    box-shadow: 0 4px 25px rgba(0, 0, 0, 0.05);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 1rem;
+    text-align: left;
+    border-bottom: 1px solid #dee2e6;
+}
+
+thead th {
+    background-color: #f1f3f5;
+    font-weight: 600;
+    color: #495057;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+}
+
+tbody tr:hover {
+    background-color: #f8f9fa;
+}
+
+tbody tr:last-child td {
+    border-bottom: none;
+}
+
+td button {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.9rem;
+    padding: 0.5rem;
+    border-radius: 6px;
+    transition: background-color 0.2s ease;
+}
+
+.container-agregar {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+#btn-abrir-modal {
+    background-color: #007bff;
+    color: white;
+    font-weight: 600;
+    font-size: 1rem;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 12px rgba(0, 123, 255, 0.15);
+}
+
+#btn-abrir-modal:hover {
+    background-color: #0069d9;
+    box-shadow: 0 6px 16px rgba(0, 123, 255, 0.2);
+    transform: translateY(-2px);
+}
+
+button[onclick*="editPersona"] {
+    color: #007bff;
+}
+
+button[onclick*="editPersona"]:hover {
+    background-color: #e7f3ff;
+}
+
+button[onclick*="deletePersona"] {
+    color: #dc3545;
+}
+
+button[onclick*="deletePersona"]:hover {
+    background-color: #fbebee;
+}
+
+.modal-overlay, .loader-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 900;
+}
+
+.loader-overlay {
+    z-index: 1000;
+}
+
+.modal-box, .loader-box {
+    background-color: #ffffff;
+    padding: 2.5rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    position: relative;
+}
+
+.modal-box {
+    width: 90%;
+    max-width: 500px;
+}
+
+.loader-box {
+    padding: 2rem 3rem;
+    font-size: 1.2rem;
+    color: #495057;
+}
+
+.modal-cerrar-btn {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 28px;
+    font-weight: bold;
+    color: #adb5bd;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.modal-cerrar-btn:hover {
+    color: #495057;
+}
+
+#form-persona {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+}
+
+.form-label {
+    font-weight: 600;
+    color: #495057;
+    margin-bottom: -0.5rem;
+}
+
+.form-control, .form-select {
+    width: 100%;
+    padding: 0.75rem;
+    font-size: 1rem;
+    border: 1px solid #ced4da;
+    border-radius: 6px;
+    background-color: #f8f6fa;
+    box-sizing: border-box;
+}
+
+.form-control:focus, .form-select:focus {
+    outline: none;
+    border-color: #007bff;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.15);
+}
+
+.form-check {
+    display: inline-block;
+    margin-right: 1.5rem;
+}
+.form-check label {
+    font-weight: normal;
+    margin-left: 0.3rem;
+}
+
+#btn-add {
+    width: 100%;
+    background-color: #007bff;
+    color: white;
+    font-weight: 600;
+    font-size: 1rem;
+    border: none;
+    padding: 0.8rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    margin-top: 1rem;
+}
+
+#btn-add:hover {
+    background-color: #0069d9;
+}
+
+.oculto {
+    display: none;
+}

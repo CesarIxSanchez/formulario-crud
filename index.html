@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro</title>
+    <link rel="stylesheet" href="assets/styles/registro.css">
+</head>
+<body>
+    <div>
+        <h1>Registro de estudiantes</h1>
+        <p>Alumno: César Antonio Ix Sánchez. 66271</p>
+    </div>
+
+    <div class="container-agregar">
+        <button id="btn-abrir-modal">Agregar nueva persona</button>
+    </div>
+
+    <div id="loader" class="loader-overlay oculto">
+        <div class="loader-box">Cargando...</div>
+    </div>
+
+    <div id="modal-formulario" class="modal-overlay oculto">
+        <div class="modal-box">
+            <button id="btn-cerrar-modal" class="modal-cerrar-btn">&times;</button>
+            <div class="container">
+                <form id="form-persona" method="post" action="https://fi.jcaguilar.dev/v1/escuela/persona">
+
+                    <label for="a1" class="form-label">Nombre: </label>
+                    <input id="a1" name="nombre" type="text" class="form-control">
+
+                    <label for="a2" class="form-label">Apellido: </label>
+                    <input id="a2" name="apellido" type="text" class="form-control">   
+
+                    <label>Sexo: </label>
+                    <div class="form-check form-check">
+                        <input id="s1" type="radio" name="sexo" value="h" > 
+                        <label for="s1">Hombre</label>
+                    </div>
+
+                    <div class="form-check form-check">
+                        <input id="s2" type="radio" name="sexo" value="m">
+                        <label for="s2">Mujer</label>
+                    </div>
+
+                    <div class="form-check form-check">
+                        <input id="s3" type="radio" name="sexo" value="o">
+                        <label for="s3">Otro</label>
+                    </div>
+                
+                    <label for="a3" class="form-label">Fecha de nacimiento: </label>
+                    <input type="date" name="fh_nac" id="a3" class="form-control">
+
+                    <label for="a4" class="form-label">Escoje tu rol:</label>
+                    <select name="id_rol" id="a4" class="form-select">
+                        <option value="1">Estudiante</option>
+                        <option value="2">Profesor</option>
+                        <option value="3">Administrativo</option>
+                        <option value="4">Otro</option>
+                    </select>
+
+                    <button id="btn-add" type="submit">Agregar</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Id</th>
+                <th>Nombre</th>
+                <th>Apellido</th>
+                <th>Sexo</th>
+                <th>Fecha_nacimiento</th>
+                <th>Rol</th>
+                <th>Editar</th>
+                <th>Borrar</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+        <tfoot>
+            <tr>
+                <th>Id</th>
+                <th>Nombre</th>
+                <th>Apellido</th>
+                <th>Sexo</th>
+                <th>Fecha_nacimiento</th>
+                <th>Rol</th>
+                <th>Editar</th>
+                <th>Borrar</th>
+            </tr>
+        </tfoot>
+    </table>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="assets/scripts/registro.js"></script>
+</body>
+</html>
